@@ -1,2 +1,7 @@
 # sqi-python-aug-2025
-Example for SQI August 2025 Python Cohort - Getting Started wit Git
+
+
+## Example for SQI August 2025 Python Cohort - Getting Started wit Git
+
+
+### Newly added line
